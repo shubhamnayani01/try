@@ -3,7 +3,7 @@ import { X, Check, Gift, ArrowRight } from 'lucide-react';
 import { PRODUCTS } from '../data/products';
 import { Product } from '../types';
 import { BlurImage } from './BlurImage';
-import imgKhazanaBox from '../assets/images/hero_slide_3_khazana_boxes_1785046983582.jpg';
+import imgKhazanaBox from '../../photos/hero-3.jpg';
 
 interface CustomGiftBuilderModalProps {
   isOpen: boolean;

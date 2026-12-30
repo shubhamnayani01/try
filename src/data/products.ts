@@ -1,64 +1,72 @@
 import { Product } from '../types';
 
 // Mava Items
-import imgKesarPeda from '../assets/images/white-penda.jpeg';
-import imgGulabPak from '../assets/images/sp-gulabpaak.jpeg';
-import imgGulabJamun from '../assets/images/gulab-jamun.jpeg';
-import imgTopraPak from '../assets/images/sp-topra-pak.jpeg';
-import imgAdadiyaPak from '../assets/images/prod_adadiya_pak_1785069354396.jpg';
-import imgDudhiHalwa from '../assets/images/dudhi-halwa.jpeg';
-import imgBadamPeda from '../assets/images/badam-peda.jpeg';
+import imgPenda from '../../photos/penda.jpeg';
+import imgGulabPak from '../../photos/sp-gulabpaak.jpeg';
+import imgGulabJamun from '../../photos/gulab-jamun.jpeg';
+import imgTopraPak from '../../photos/sp-topra-pak.jpeg';
+import imgDudhiHalwa from '../../photos/dudhi-halwa.jpeg';
+import imgBadamPeda from '../../photos/badam-peda.jpeg';
 
 // Pure Ghee Items
-import imgMohanthal from '../assets/images/special-mohanthal.jpeg';
-import imgMagdariyaLaddu from '../assets/images/magdadiya-laddu.jpeg';
-import imgMotichoorLaddu from '../assets/images/motichoor-ladoo.jpeg';
-import imgChurmiyaLaddu from '../assets/images/churma-laddu.jpeg';
-import imgDryfruitsLaddu from '../assets/images/motichoor-ladoo.jpeg';
-import imgSaata from '../assets/images/saata.jpeg';
-import imgMesubPak from '../assets/images/mesuk.jpeg';
-import imgAnjeerBarfi from '../assets/images/prod_anjeer_barfi_1785069382538.jpg';
-import imgBadamiNiloHalvo from '../assets/images/badami-nela-halwa.jpeg';
-import imgKarachiHalwa from '../assets/images/karachi_bombay_halwa_1786862462408.jpg';
+import imgMohanthal from '../../photos/special-mohanthal.jpeg';
+import imgMagdariyaLaddu from '../../photos/magdadiya-laddu.jpeg';
+import imgMotichoorLaddu from '../../photos/motichoor-ladoo.jpeg';
+import imgChurmiyaLaddu from '../../photos/churma-laddu.jpeg';
+import imgSaata from '../../photos/saata.jpeg';
+import imgMesubPak from '../../photos/mesuk.jpeg';
+import imgBadamiNiloHalvo from '../../photos/badami-nela-halwa.jpeg';
 
 // Tel Items
-import imgRegulerSaata from '../assets/images/sp-mini-sata.jpeg';
+import imgRegulerSaata from '../../photos/sp-mini-sata.jpeg';
 
 // Kaju Special
-import imgKajuKatli from '../assets/images/kaju-katli.jpeg';
-import imgKajuKesharRoll from '../assets/images/kaju-roll.jpeg';
-import imgKajuPizza from '../assets/images/sp-kaju-pizza.jpeg';
-import imgKajuSahiGulab from '../assets/images/kaju-sahi-gulab.jpeg';
-import imgKajuChocoLava from '../assets/images/kaju-choco-lava.jpeg';
-import imgKajuDryfruitsMalai from '../assets/images/malai-sandwich.jpeg';
-import imgRostala from '../assets/images/rosetella.jpeg';
-import imgKajuKesharMilk from '../assets/images/kaju-kesar-milk.jpeg';
-import imgKajuBiscooof from '../assets/images/kaju-biscoff.jpeg';
-import imgBiscooofPizza from '../assets/images/biscoff-pizza.jpeg';
+import imgKajuKatli from '../../photos/kaju-katli.jpeg';
+import imgKajuKesharRoll from '../../photos/kaju-roll.jpeg';
+import imgKajuPizza from '../../photos/sp-kaju-pizza.jpeg';
+import imgKajuSahiGulab from '../../photos/kaju-sahi-gulab.jpeg';
+import imgKajuChocoLava from '../../photos/kaju-choco-lava.jpeg';
+import imgKajuDryfruitsMalai from '../../photos/malai-sandwich.jpeg';
+import imgRostala from '../../photos/rosetella.jpeg';
+import imgKajuKesharMilk from '../../photos/kaju-kesar-milk.jpeg';
+import imgKajuBiscoff from '../../photos/kaju-biscoff.jpeg';
+import imgBiscooofPizza from '../../photos/biscoff-pizza.jpeg';
 
 // Milk Items
-import imgWhiteBarfi from '../assets/images/white-barfi.jpeg';
-import imgRoseBarfi from '../assets/images/rose-barfi.jpeg';
-import imgSekelaPenda from '../assets/images/roasted-penda.jpeg';
-import imgMilkCake from '../assets/images/roasted-milk-cake.jpeg';
-import imgRoastedGulabPak from '../assets/images/roasted-gulabpak.jpeg';
+import imgWhiteBarfi from '../../photos/white-barfi.jpeg';
+import imgRoseBarfi from '../../photos/rose-barfi.jpeg';
+import imgSekelaPenda from '../../photos/roasted-penda.jpeg';
+import imgMilkCake from '../../photos/roasted-milk-cake.jpeg';
+import imgRoastedGulabPak from '../../photos/roasted-gulabpak.jpeg';
+import imgMalaiPenda from '../../photos/malai_penda.jpeg';
 
 // Farsan & Others
-import imgKesarShrikhand from '../assets/images/srikhand.jpeg';
-import imgFarsanPlatter from '../assets/images/gujarati_farsan_platter_1786860590812.jpg';
-import imgBhavnagariGathiya from '../assets/images/bhavnagari_gathiya_farsan_1787562820088.jpg';
-import imgBesanPapdi from '../assets/images/crispy_besan_papdi_1787562839870.jpg';
-import imgGoldenSev from '../assets/images/golden_crispy_sev_1787562859650.jpg';
-import imgMixChavanu from '../assets/images/gujarati_mix_chavanu_1787562876669.jpg';
-import imgPauvaBatakaChavdo from '../assets/images/pauva_bataka_chavdo_1787562897152.jpg';
-import imgSpicyAluBhujia from '../assets/images/spicy_alu_bhujia_1787562915726.jpg';
-import imgBengaliRasgulla from '../assets/images/bengali_rasgulla_sweet_1786860608299.jpg';
+import imgWhiteShrikhand from '../../photos/srikhand.jpeg';
+import imgKesarShrikhand from '../../photos/keshar-srikhand.jpeg';
+
+// Bengali Individual Images
+import imgChamCham from '../../photos/cham-cham.jpeg';
+import imgKesarKali from '../../photos/kesar-kali.jpeg';
+import imgMangoDelight from '../../photos/mango_delight.jpeg';
+import imgMixChevdo from '../../photos/mix_chevdo.jpeg';
 
 // New Farsan Images
-import imgLasaniyaLakadiya from '../assets/images/lasaniya_lakadiya.jpeg';
-import imgLakadiya from '../assets/images/lakadiya.jpeg';
-import imgJinaBhavnagari from '../assets/images/jina_bhavnagari.jpeg';
-import imgChevdo from '../assets/images/chevdo.jpeg';
+import imgLasaniyaLakadiya from '../../photos/lasaniya_lakadiya.jpeg';
+import imgLakadiya from '../../photos/lakadiya.jpeg';
+import imgJinaBhavnagari from '../../photos/jina_bhavnagari.jpeg';
+import imgChevdo from '../../photos/chevdo.jpeg';
+import imgAdadiya from '../../photos/adadiya.jpeg';
+import imgGundarPak from '../../photos/gundarpak.jpeg';
+import imgKhajurPak from '../../photos/khajurpak.jpeg';
+import imgMasalaPapdi from '../../photos/masalapapdi.jpeg';
+import imgNailonSev from '../../photos/sev.jpeg';
+import imgSev from '../../photos/sev.jpeg';
+import imgKhataMitha from '../../photos/khata-mitha.jpeg';
+import imgGajarChevdo from '../../photos/gajarchevdo.jpeg';
+import imgBanglorichevdo from '../../photos/banglori.jpeg';
+
+// Inline placeholder for products without a photo in photos/
+const imgMissingPic = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FBF8F4"/><stop offset="100%" stop-color="#F2EBE1"/></linearGradient></defs><rect width="800" height="600" fill="url(#bg)"/><rect x="24" y="24" width="752" height="552" rx="16" fill="none" stroke="#D8C8B4" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.8"/><g transform="translate(400,240)"><circle r="60" fill="#EAD9C5" opacity="0.5"/><circle r="46" fill="#FFF" stroke="#D4AF37" stroke-width="2" opacity="0.9"/><path d="M-18-8l6-8h24l6 8h4a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4h-44a4 4 0 0 1-4-4V-4a4 4 0 0 1 4-4z" fill="none" stroke="#8C2B38" stroke-width="2.5" stroke-linejoin="round"/><circle cx="0" cy="5" r="9" fill="none" stroke="#8C2B38" stroke-width="2.5"/><circle cx="16" cy="-2" r="2" fill="#D4AF37"/></g><text x="400" y="345" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="600" fill="#4A1017" text-anchor="middle" letter-spacing="1">PHOTO COMING SOON</text><text x="400" y="375" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#8C7662" text-anchor="middle">Fresh Authentic Preparation &#8226; Image Missing</text><text x="400" y="420" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#C59B27" text-anchor="middle">M.H. Sweets</text></svg>`)}`;
 
 export const PRODUCTS: Product[] = [
   // ==========================================
@@ -73,7 +81,7 @@ export const PRODUCTS: Product[] = [
     category: 'Mava Items',
     categoryId: 'mava-items',
     isBestSeller: true,
-    image: imgKesarPeda,
+    image: imgPenda,
     description: 'Authentic mava penda made with fresh khoya, green cardamom, and love.',
     ingredients: ['Fresh Khoya (Milk Mawa)', 'Sugar', 'Green Cardamom'],
     shelfLife: '20 Days',
@@ -86,7 +94,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'mava-gulab-pak',
-    name: 'Gulab pak',
+    name: 'sp. Gulab pak',
     price: 400,
     rating: 4.95,
     reviewsCount: 280,
@@ -150,7 +158,7 @@ export const PRODUCTS: Product[] = [
     category: 'Mava Items',
     categoryId: 'mava-items',
     isFestive: true,
-    image: imgAdadiyaPak,
+    image: imgAdadiya,
     description: 'Nutritious winter mava adadiya pak rich in black gram flour and spices.',
     ingredients: ['Urad Flour', 'Fresh Mawa', 'Edible Gum', 'Dry Ginger', 'Almonds'],
     shelfLife: '30 Days',
@@ -169,7 +177,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 165,
     category: 'Mava Items',
     categoryId: 'mava-items',
-    image: imgAdadiyaPak,
+    image: imgGundarPak,
     description: 'Traditional mava sweet enriched with crunchy edible gum (gundar) and dry fruits.',
     ingredients: ['Edible Gum (Gundar)', 'Fresh Mawa', 'Sugar', 'Cashews', 'Almonds'],
     shelfLife: '30 Days',
@@ -205,7 +213,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 175,
     category: 'Mava Items',
     categoryId: 'mava-items',
-    image: imgAdadiyaPak,
+    image: imgMissingPic,
     description: 'Winter specialty adadiya prepared with pure organic jaggery (gor) and mava.',
     ingredients: ['Pure Jaggery (Gor)', 'Urad Flour', 'Fresh Mawa', 'Nuts', 'Herbs'],
     shelfLife: '30 Days',
@@ -327,7 +335,7 @@ export const PRODUCTS: Product[] = [
     category: 'Pure Ghee Items',
     categoryId: 'pure-ghee',
     isPureGhee: true,
-    image: imgMotichoorLaddu,
+    image: imgMissingPic,
     description: 'Classic boondi laddus crafted in pure Desi Ghee with cardamom aroma.',
     ingredients: ['Gram Flour', 'Pure Desi Ghee', 'Sugar Syrup', 'Cardamom'],
     shelfLife: '20 Days',
@@ -347,7 +355,7 @@ export const PRODUCTS: Product[] = [
     categoryId: 'pure-ghee',
     isPureGhee: true,
     isDryFruit: true,
-    image: imgDryfruitsLaddu,
+    image: imgMissingPic,
     description: 'Nutritious laddus made with pure Desi Ghee, almonds, cashews, and pistachios.',
     ingredients: ['Cashews', 'Almonds', 'Pistachios', 'Pure Desi Ghee', 'Cardamom'],
     shelfLife: '30 Days',
@@ -407,7 +415,7 @@ export const PRODUCTS: Product[] = [
     categoryId: 'pure-ghee',
     isPureGhee: true,
     isDryFruit: true,
-    image: imgAnjeerBarfi,
+    image: imgKhajurPak,
     description: 'Naturally sweet date barfi cooked with pure Desi Ghee and mixed nuts.',
     ingredients: ['Dates (Khajur)', 'Pure Desi Ghee', 'Almonds', 'Cashews'],
     shelfLife: '40 Days',
@@ -445,7 +453,7 @@ export const PRODUCTS: Product[] = [
     category: 'Pure Ghee Items',
     categoryId: 'pure-ghee',
     isPureGhee: true,
-    image: imgKarachiHalwa,
+    image: imgMissingPic,
     description: 'Classic dry bombay halwa prepared with rich Desi Ghee and cashew bits.',
     ingredients: ['Cornstarch/Wheat', 'Pure Desi Ghee', 'Sugar', 'Cashews'],
     shelfLife: '30 Days',
@@ -588,7 +596,7 @@ export const PRODUCTS: Product[] = [
     category: 'Kaju Special',
     categoryId: 'kaju-special',
     isDryFruit: true,
-    image: imgAnjeerBarfi,
+    image: imgMissingPic,
     description: 'Rich fig and cashew halwa loaded with almonds and pistachios.',
     ingredients: ['Sun-dried Figs', 'Cashews', 'Almonds', 'Pistachios'],
     shelfLife: '40 Days',
@@ -658,14 +666,14 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'kaju-biscooof',
-    name: 'Kaju Biscooof',
+    name: 'Kaju Biscoff',
     price: 1200,
     rating: 4.97,
     reviewsCount: 190,
     category: 'Kaju Special',
     categoryId: 'kaju-special',
     isDryFruit: true,
-    image: imgKajuBiscooof,
+    image: imgKajuBiscoff,
     description: 'Modern fusion cashew rolls with lotus biscoff caramel cream center.',
     ingredients: ['Cashews', 'Biscoff Paste', 'Sugar', 'Butter'],
     shelfLife: '25 Days',
@@ -704,7 +712,7 @@ export const PRODUCTS: Product[] = [
     category: 'Kaju Special',
     categoryId: 'kaju-special',
     isDryFruit: true,
-    image: imgAnjeerBarfi,
+    image: imgMissingPic,
     description: 'Multi-layered fig, cashew, and pistachio cassata slices.',
     ingredients: ['Figs', 'Cashews', 'Pistachios', 'Sugar'],
     shelfLife: '35 Days',
@@ -800,7 +808,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 135,
     category: 'Milk Items',
     categoryId: 'milk-items',
-    image: imgKesarPeda,
+    image: imgMalaiPenda,
     description: 'Soft cream malai pedas seasoned with organic cardamom.',
     ingredients: ['Milk Cream (Malai)', 'Khoya', 'Sugar', 'Cardamom'],
     shelfLife: '15 Days',
@@ -828,26 +836,6 @@ export const PRODUCTS: Product[] = [
       { label: '1 Kg', price: 560 }
     ]
   },
-  {
-    id: 'milk-sp-gulab-pak',
-    name: 'Sp.Gulab Pak',
-    price: 520,
-    rating: 4.93,
-    reviewsCount: 210,
-    category: 'Milk Items',
-    categoryId: 'milk-items',
-    isBestSeller: true,
-    image: imgGulabPak,
-    description: 'Special edition Gulab Pak with extra saffron and pistachios.',
-    ingredients: ['Fresh Mawa', 'Rose Petals', 'Saffron', 'Cashews', 'Pistachios'],
-    shelfLife: '25 Days',
-    tag: 'House Special',
-    weights: [
-      { label: '250g', price: 130 },
-      { label: '500g', price: 260 },
-      { label: '1 Kg', price: 520 }
-    ]
-  },
 
   // ==========================================
   // 6. BENGALI SWEETS
@@ -860,7 +848,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 190,
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgMissingPic,
     description: 'Soft and spongy fresh chhena balls soaked in light rose sugar syrup.',
     ingredients: ['Fresh Cottage Cheese (Chhena)', 'Sugar Syrup', 'Rose Water'],
     shelfLife: '7 Days (Refrigerated)',
@@ -878,7 +866,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 175,
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgMissingPic,
     description: 'Soft chhena sandwich stuffed with sweet cream malai and pistachios.',
     ingredients: ['Chhena', 'Sweetened Cream', 'Pistachios', 'Sugar Syrup'],
     shelfLife: '7 Days (Refrigerated)',
@@ -896,7 +884,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 130,
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgKesarKali,
     description: 'Saffron-infused chhena sweet dipped in cardamom syrup.',
     ingredients: ['Chhena', 'Kashmiri Saffron', 'Sugar Syrup', 'Cardamom'],
     shelfLife: '7 Days (Refrigerated)',
@@ -914,7 +902,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 120,
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgChamCham,
     description: 'Traditional oval chhena sweet coated in dried coconut flakes.',
     ingredients: ['Chhena', 'Coconut Flakes', 'Sugar Syrup', 'Rose Water'],
     shelfLife: '7 Days (Refrigerated)',
@@ -933,7 +921,7 @@ export const PRODUCTS: Product[] = [
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
     isBestSeller: true,
-    image: imgBengaliRasgulla,
+    image: imgMissingPic,
     description: 'Mini chhena grape pearls soaked in thick saffron rabadi.',
     ingredients: ['Mini Chhena Balls', 'Saffron Rabadi', 'Pistachios', 'Cardamom'],
     shelfLife: '5 Days (Refrigerated)',
@@ -952,7 +940,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 140,
     category: 'Bengali Sweets',
     categoryId: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgMangoDelight,
     description: 'Fresh mango pulp flavored chhena sweet delight.',
     ingredients: ['Chhena', 'Alphonso Mango Pulp', 'Sugar Syrup'],
     shelfLife: '7 Days (Refrigerated)',
@@ -974,7 +962,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 130,
     category: 'Shrikhand',
     categoryId: 'shrikhand',
-    image: imgKesarShrikhand,
+    image: imgWhiteShrikhand,
     description: 'Creamy hung curd whipped with cardamom, nutmeg, and sugar.',
     ingredients: ['Hung Curd (Chakka)', 'Sugar', 'Green Cardamom', 'Nutmeg'],
     shelfLife: '10 Days (Refrigerated)',
@@ -1016,7 +1004,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 180,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgBesanPapdi,
+    image: imgMissingPic,
     description: 'Crispy gram flour papadi spiced with carom seeds (ajwain).',
     ingredients: ['Besan', 'Oil', 'Ajwain', 'Black Pepper', 'Salt'],
     shelfLife: '45 Days',
@@ -1034,7 +1022,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 160,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgGoldenSev,
+    image: imgSev,
     description: 'Classic crunchy besan sev snack.',
     ingredients: ['Besan', 'Refined Oil', 'Salt', 'Asafoetida'],
     shelfLife: '45 Days',
@@ -1053,7 +1041,7 @@ export const PRODUCTS: Product[] = [
     category: 'Farsan',
     categoryId: 'farsan',
     isBestSeller: true,
-    image: imgBhavnagariGathiya,
+    image: imgMissingPic,
     description: 'Soft and porous authentic Bhavnagari gathiya.',
     ingredients: ['Besan', 'Black Pepper', 'Ajwain', 'Oil', 'Salt'],
     shelfLife: '45 Days',
@@ -1072,7 +1060,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 130,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgBhavnagariGathiya,
+    image: imgMissingPic,
     description: 'Crispy flower-shaped champakali gathiya savory.',
     ingredients: ['Besan', 'Oil', 'Spices', 'Salt'],
     shelfLife: '45 Days',
@@ -1126,7 +1114,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 175,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgSpicyAluBhujia,
+    image: imgMissingPic,
     description: 'Crispy potato-infused bhujia sev seasoned with tangy spices.',
     ingredients: ['Mashed Potatoes', 'Besan', 'Chili Powder', 'Amchur', 'Salt'],
     shelfLife: '40 Days',
@@ -1144,7 +1132,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 140,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgBesanPapdi,
+    image: imgMasalaPapdi,
     description: 'Spicy masala papdi blended with chili and chatpata spices.',
     ingredients: ['Besan', 'Red Chili', 'Garam Masala', 'Ajwain', 'Oil'],
     shelfLife: '45 Days',
@@ -1180,7 +1168,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 125,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgGoldenSev,
+    image: imgNailonSev,
     description: 'Ultra-thin nylon sev ideal for chaat toppings and bhel.',
     ingredients: ['Gram Flour', 'Oil', 'Turmeric', 'Salt'],
     shelfLife: '45 Days',
@@ -1198,7 +1186,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 170,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgMixChavanu,
+    image: imgMixChevdo,
     description: 'Classic Gujarati mixture chavanu with puffed rice and fried lentil nuggets.',
     ingredients: ['Puffed Rice', 'Besan Sev', 'Peanuts', 'Fried Lentils', 'Spices'],
     shelfLife: '45 Days',
@@ -1216,7 +1204,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 185,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgMixChavanu,
+    image: imgKhataMitha,
     description: 'Tangy-sweet crunchy mixture with sago, peanuts, and sev.',
     ingredients: ['Besan Sev', 'Puffed Rice', 'Peanuts', 'Sugar', 'Mango Powder'],
     shelfLife: '45 Days',
@@ -1235,7 +1223,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 115,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgMixChavanu,
+    image: imgBanglorichevdo,
     description: 'Crispy South-style spiced banglori mixture with curry leaves.',
     ingredients: ['Fried Gram Flour', 'Curry Leaves', 'Peanuts', 'Chili'],
     shelfLife: '40 Days',
@@ -1271,7 +1259,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 95,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgPauvaBatakaChavdo,
+    image: imgMissingPic,
     description: 'Chatpata spiced puffed rice packet.',
     ingredients: ['Puffed Rice', 'Turmeric', 'Chili Powder', 'Salt', 'Oil'],
     shelfLife: '60 Days',
@@ -1290,7 +1278,7 @@ export const PRODUCTS: Product[] = [
     categoryId: 'farsan',
     isBestSeller: true,
     isDryFruit: true,
-    image: imgChevdo,
+    image: imgMissingPic,
     description: 'Royal dry fruit chavdo packet packed with cashews, raisins, and almonds.',
     ingredients: ['Cashews', 'Almonds', 'Raisins', 'Potato Wafers', 'Spices'],
     shelfLife: '45 Days',
@@ -1308,7 +1296,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 165,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgChevdo,
+    image: imgMissingPic,
     description: 'Fasting (Farali) crispy potato stick chavdo with peanuts and rock salt.',
     ingredients: ['Potato Shreds', 'Peanuts', 'Rock Salt (Sendha Namak)', 'Black Pepper'],
     shelfLife: '45 Days',
@@ -1320,14 +1308,14 @@ export const PRODUCTS: Product[] = [
     ]
   },
   {
-    id: 'farsan-gajar-chavdo',
-    name: 'Gajar Chavdo',
+    id: 'farsan-gajar-chevdo',
+    name: 'Gajar Chevdo',
     price: 320,
     rating: 4.89,
     reviewsCount: 110,
     category: 'Farsan',
     categoryId: 'farsan',
-    image: imgChevdo,
+    image: imgGajarChevdo,
     description: 'Special carrot shred (gajar) savory chavdo snack.',
     ingredients: ['Crispy Carrot Shreds', 'Potato', 'Peanuts', 'Spices'],
     shelfLife: '40 Days',

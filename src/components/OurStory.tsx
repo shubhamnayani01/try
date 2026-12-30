@@ -2,7 +2,7 @@ import React from 'react';
 import { MapPin } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { BlurImage } from './BlurImage';
-import imgGulabPak from '../assets/images/hero_slide_2_gulab_pak_1785046969331.jpg';
+import imgGulabPak from '../../photos/hero-2.jpg';
 
 export const OurStory: React.FC = () => {
   const timeline = [

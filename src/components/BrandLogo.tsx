@@ -1,5 +1,5 @@
 import React from 'react';
-import officialLogoImg from '../assets/images/mh_sweets_logo_official_1785069046531.jpg';
+import officialLogoImg from '../../photos/logo.jpg';
 
 interface BrandLogoProps {
   variant?: 'light' | 'dark' | 'purple';

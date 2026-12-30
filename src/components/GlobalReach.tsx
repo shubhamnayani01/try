@@ -3,8 +3,8 @@ import { Globe, MessageCircle } from 'lucide-react';
 import { BlurImage } from './BlurImage';
 
 // Actual photos for worldwide reach
-import imgDubai from '../assets/images/dubai.jpeg';
-import imgChina from '../assets/images/china.jpeg';
+import imgDubai from '../../photos/dubai.jpeg';
+import imgChina from '../../photos/china.jpeg';
 
 interface GlobalReachProps {
   onExploreCatalog?: () => void;

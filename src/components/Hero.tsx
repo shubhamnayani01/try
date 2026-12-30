@@ -12,9 +12,9 @@ import {
 import { motion, AnimatePresence } from 'motion/react';
 
 // Imported Local High-Resolution Generated Assets matching exact prompt attachments
-import slide1Img from '../assets/images/hero_slide_1_catalog_1785046954935.jpg';
-import slide2Img from '../assets/images/hero_slide_2_gulab_pak_1785046969331.jpg';
-import slide3Img from '../assets/images/hero_slide_3_khazana_boxes_1785046983582.jpg';
+import slide1Img from '../../photos/hero-1.jpg';
+import slide2Img from '../../photos/hero-2.jpg';
+import slide3Img from '../../photos/hero-3.jpg';
 
 interface HeroProps {
   onExploreCatalog: () => void;

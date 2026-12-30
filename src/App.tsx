@@ -50,13 +50,17 @@ export default function App() {
     }
   });
 
-  // Wishlist State (Persisted in localStorage)
+  // Wishlist State (Persisted in localStorage, filtered to existing product IDs)
   const [wishlistIds, setWishlistIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem('mh_sweets_wishlist');
-      return saved ? JSON.parse(saved) : ['kaju-katli-royal', 'motichoor-laddu-kesar'];
+      if (!saved) return [];
+      const parsed = JSON.parse(saved);
+      if (!Array.isArray(parsed)) return [];
+      const validIds = new Set(PRODUCTS.map((p) => p.id));
+      return parsed.filter((id): id is string => typeof id === 'string' && validIds.has(id));
     } catch {
-      return ['kaju-katli-royal', 'motichoor-laddu-kesar'];
+      return [];
     }
   });
 

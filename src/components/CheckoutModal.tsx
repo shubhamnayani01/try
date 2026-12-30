@@ -3,7 +3,7 @@ import { X, CheckCircle2, ShieldCheck, QrCode, Sparkles, MapPin, Upload, Image a
 import confetti from 'canvas-confetti';
 import { CartItem } from '../types';
 import { BlurImage } from './BlurImage';
-import officialLogoImg from '../assets/images/mh_sweets_logo_official_1785069046531.jpg';
+import officialLogoImg from '../../photos/logo.jpg';
 import qrCodeImg from '../../photos/qr_code.jpeg';
 
 interface CheckoutModalProps {

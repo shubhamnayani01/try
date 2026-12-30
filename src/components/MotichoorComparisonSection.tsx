@@ -2,8 +2,8 @@ import React, { useState, useRef, useCallback } from 'react';
 import { Sparkles, ShoppingBag, ArrowLeftRight, Check, Star, ShieldCheck } from 'lucide-react';
 import { Product } from '../types';
 import { PRODUCTS } from '../data/products';
-import imgBoondi from '../assets/images/boondi_golden_pearls_1787807425958.jpg';
-import imgMotichoorLadoo from '../assets/images/motichoor_ladoo_finished_1787807442392.jpg';
+const imgBoondi = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><rect width="800" height="450" fill="#F2EBE1"/><rect x="20" y="20" width="760" height="410" rx="14" fill="none" stroke="#D8C8B4" stroke-width="2" stroke-dasharray="8 6"/><text x="400" y="220" font-family="system-ui,sans-serif" font-size="22" font-weight="600" fill="#4A1017" text-anchor="middle">BOONDI PHOTO MISSING</text><text x="400" y="252" font-family="system-ui,sans-serif" font-size="14" fill="#8C7662" text-anchor="middle">Add photos/boondi.jpg to replace</text></svg>`)}`;
+import imgMotichoorLadoo from '../../photos/motichoor-finished.jpg';
 
 interface MotichoorComparisonSectionProps {
   onAddToCart: (product: Product, weightLabel: string, price: number, qty?: number) => void;

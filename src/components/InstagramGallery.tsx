@@ -2,21 +2,21 @@ import React from 'react';
 import { Instagram, Heart } from 'lucide-react';
 import { BlurImage } from './BlurImage';
 
-import imgKajuKatli from '../assets/images/prod_kaju_katli_1785069340217.jpg';
-import imgMotichoor from '../assets/images/prod_motichoor_laddu_1785069370521.jpg';
-import imgGulabJamun from '../assets/images/prod_gulab_jamun_1785069413701.jpg';
-import imgAnjeerBarfi from '../assets/images/prod_anjeer_barfi_1785069382538.jpg';
-import imgGulabPak from '../assets/images/hero_slide_2_gulab_pak_1785046969331.jpg';
-import imgKesarPeda from '../assets/images/prod_kesar_peda_1785069317594.jpg';
+import imgKajuKatli from '../../photos/kaju-katli.jpeg';
+import imgMotichoor from '../../photos/motichoor-ladoo.jpeg';
+import imgGulabJamun from '../../photos/gulab-jamun.jpeg';
+import imgMohanthal from '../../photos/special-mohanthal.jpeg';
+import imgGulabPak from '../../photos/sp-gulabpaak.jpeg';
+import imgPenda from '../../photos/penda.jpeg';
 
 export const InstagramGallery: React.FC = () => {
   const posts = [
     { id: 1, image: imgKajuKatli, likes: '2.4K', title: 'Shahi Kaju Katli' },
     { id: 2, image: imgMotichoor, likes: '3.1K', title: 'Kesar Motichoor' },
     { id: 3, image: imgGulabJamun, likes: '1.8K', title: 'Soft Gulab Jamun' },
-    { id: 4, image: imgAnjeerBarfi, likes: '4.2K', title: 'Anjeer Dryfruit Barfi' },
+    { id: 4, image: imgMohanthal, likes: '4.2K', title: 'Special Mohanthal' },
     { id: 5, image: imgGulabPak, likes: '5.0K', title: 'Special Gulab Pak' },
-    { id: 6, image: imgKesarPeda, likes: '2.9K', title: 'Traditional Kesar Peda' }
+    { id: 6, image: imgPenda, likes: '2.9K', title: 'Traditional Penda' }
   ];
 
   return (

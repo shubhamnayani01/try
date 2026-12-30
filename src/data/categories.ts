@@ -1,20 +1,20 @@
 import { Category } from '../types';
 
-import imgKesarPeda from '../assets/images/prod_kesar_peda_1785069317594.jpg';
-import imgMesubPak from '../assets/images/prod_mesub_pak_1785069329681.jpg';
-import imgKajuKatli from '../assets/images/prod_kaju_katli_1785069340217.jpg';
-import imgMohanthal from '../assets/images/prod_mohanthal_1785069397753.jpg';
-import imgKesarShrikhand from '../assets/images/kesar_shrikhand_bowl_1786860572916.jpg';
-import imgFarsanPlatter from '../assets/images/gujarati_farsan_platter_1786860590812.jpg';
-import imgBengaliRasgulla from '../assets/images/bengali_rasgulla_sweet_1786860608299.jpg';
-import imgMilkCake from '../assets/images/milk_cake_barfi_1786860624298.jpg';
+import imgPenda from '../../photos/penda.jpeg';
+import imgMesuk from '../../photos/mesuk.jpeg';
+import imgKajuKatli from '../../photos/kaju-katli.jpeg';
+import imgMohanthal from '../../photos/special-mohanthal.jpeg';
+import imgShrikhand from '../../photos/srikhand.jpeg';
+import imgChevdo from '../../photos/chevdo.jpeg';
+import imgChamCham from '../../photos/cham-cham.jpeg';
+import imgMilkCake from '../../photos/roasted-milk-cake.jpeg';
 
 export const CATEGORIES: Category[] = [
   {
     id: 'mava-items',
     name: 'Mava Items',
     slug: 'mava-items',
-    image: imgKesarPeda,
+    image: imgPenda,
     description: 'Traditional milk khoya delicacies including Penda, Gulab Pak, Dudhi Halvo, and Adadiya.',
     itemCount: 9,
     iconName: 'Crown'
@@ -32,7 +32,7 @@ export const CATEGORIES: Category[] = [
     id: 'tel-items',
     name: 'Tel Items',
     slug: 'tel-items',
-    image: imgMesubPak,
+    image: imgMesuk,
     description: 'Crispy and traditional sweet delicacies prepared in refined oil.',
     itemCount: 1,
     iconName: 'Sparkles'
@@ -52,14 +52,14 @@ export const CATEGORIES: Category[] = [
     slug: 'milk-items',
     image: imgMilkCake,
     description: 'Fresh milk barfi varieties, Milk Cake, Sekela Penda, and Malai Penda.',
-    itemCount: 7,
+    itemCount: 6,
     iconName: 'Heart'
   },
   {
     id: 'bengali-sweets',
     name: 'Bengali Sweets',
     slug: 'bengali-sweets',
-    image: imgBengaliRasgulla,
+    image: imgChamCham,
     description: 'Authentic chhena sweets — Rasgulla, Malai Sandwich, Cham Cham, and Saffron Rabadi.',
     itemCount: 6,
     iconName: 'Heart'
@@ -68,7 +68,7 @@ export const CATEGORIES: Category[] = [
     id: 'shrikhand',
     name: 'Shrikhand',
     slug: 'shrikhand',
-    image: imgKesarShrikhand,
+    image: imgShrikhand,
     description: 'Rich, creamy whipped hung curd in White and Keshar Dryfruits flavors.',
     itemCount: 2,
     iconName: 'Flame'
@@ -77,7 +77,7 @@ export const CATEGORIES: Category[] = [
     id: 'farsan',
     name: 'Farsan',
     slug: 'farsan',
-    image: imgFarsanPlatter,
+    image: imgChevdo,
     description: 'Crispy Gujarati savories — Papadi, Sev, Gathiya, Chavdo, and special mixtures.',
     itemCount: 18,
     iconName: 'Flame'

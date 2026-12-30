@@ -3,7 +3,7 @@ import { ArrowUp, ArrowRight, Instagram, Facebook, MessageSquare } from 'lucide-
 import { ViewState } from '../types';
 import { BrandLogo } from './BrandLogo';
 import { BlurImage } from './BlurImage';
-import imgStorefront from '../assets/images/mh_sweets_storefront_night_1787827621460.jpg';
+import imgStorefront from '../../photos/storefront.jpg';
 
 interface FooterProps {
   onNavigate: (view: ViewState, categoryId?: string) => void;
