@@ -26,7 +26,7 @@ import imgKajuKesharRoll from '../../photos/kaju-roll.jpeg';
 import imgKajuPizza from '../../photos/sp-kaju-pizza.jpeg';
 import imgKajuSahiGulab from '../../photos/kaju-sahi-gulab.jpeg';
 import imgKajuChocoLava from '../../photos/kaju-choco-lava.jpeg';
-import imgKajuDryfruitsMalai from '../../photos/malai-sandwich.jpeg';
+// import imgKajuDryfruitsMalai from '../../photos/malai-sandwich.jpeg';
 import imgRostala from '../../photos/rosetella.jpeg';
 import imgKajuKesharMilk from '../../photos/kaju-kesar-milk.jpeg';
 import imgKajuBiscoff from '../../photos/kaju-biscoff.jpeg';
@@ -374,7 +374,7 @@ export const PRODUCTS: Product[] = [
     category: 'Pure Ghee Items',
     categoryId: 'pure-ghee',
     isPureGhee: true,
-    image: imgSaata,
+    image: imgRegulerSaata,
     description: 'Crisp layered sweet sata made in 100% pure Desi Ghee.',
     ingredients: ['Refined Flour', 'Pure Desi Ghee', 'Sugar Coating'],
     shelfLife: '30 Days',
@@ -475,7 +475,7 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 90,
     category: 'Tel Items',
     categoryId: 'tel-items',
-    image: imgRegulerSaata,
+    image: imgSaata,
     description: 'Crispy layered sweet regular sata prepared with refined cooking oil.',
     ingredients: ['Refined Wheat Flour', 'Refined Oil', 'Sugar Coating'],
     shelfLife: '30 Days',
@@ -616,7 +616,7 @@ export const PRODUCTS: Product[] = [
     category: 'Kaju Special',
     categoryId: 'kaju-special',
     isDryFruit: true,
-    image: imgKajuDryfruitsMalai,
+    image: imgMissingPic,
     description: 'Smooth cashew malai rolls stuffed with coarsely ground dry fruits.',
     ingredients: ['Cashews', 'Milk Malai', 'Almonds', 'Pistachios'],
     shelfLife: '25 Days',
